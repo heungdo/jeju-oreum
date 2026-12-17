@@ -2,6 +2,7 @@
   "title": "설문대할망이 들려주는 제주 오름 24곳",
   "intro": "어이구, 혼저 옵서예. 이 할망이 치마폭에 흙을 담아 나르다 떨어뜨린 게 다 오름이 됐주게.",
   "notice": "근디 높이랑 걷는 시간은 책마다 조금씩 다르게 적혀 있으니, 가기 전에 공식 안내(비짓제주, 제주특별자치도 같은 데)로 한 번 더 확인허라이. 출입 통제나 예약 여부도 철마다 바뀐다이.",
+  "verifyGuide": "verify 목록의 항목은 모두 '확인 필요'예요. 공식 자료(비짓제주, 제주특별자치도, 각 시설 안내)와 대조하기 전까지 사실로 쓰지 마세요. 목록에 없는 수치도 대조한 건 아니에요.",
   "fieldGuide": {
     "region": "동·서·남·북·중산간 중 하나 (중산간: 해안과 한라산 사이 높은 들판)",
     "summitMinutes": "주차장·입구에서 정상까지 오르는 시간(분), 대략값",
@@ -14,6 +15,10 @@
   "oreums": [
     {
       "id": "seongsan-ilchulbong",
+      "verify": [
+        { "field": "입장 정보", "reason": "입장료와 일출 시간대 개방 여부는 시기마다 달라질 수 있어요." },
+        { "field": "summitMinutes", "reason": "계단 구간 기준이라 자료마다 20~40분으로 다르게 적혀요." }
+      ],
       "name": "성산일출봉",
       "location": "서귀포시 성산읍 성산리",
       "region": "동",
@@ -33,6 +38,10 @@
     },
     {
       "id": "saebyeol-oreum",
+      "verify": [
+        { "field": "s", "reason": "e" },
+        { "field": "\"", "reason": "3" }
+      ],
       "name": "새별오름",
       "location": "제주시 애월읍 봉성리",
       "region": "서",
@@ -52,6 +61,10 @@
     },
     {
       "id": "darangshi-oreum",
+      "verify": [
+        { "field": "summitMinutes", "reason": "30분 하나로 적었지만 자료마다 25~40분으로 달라요." },
+        { "field": "roundTrip", "reason": "분화구 둘레를 도는 시간이 포함돼 있어 코스별 확인이 필요해요." }
+      ],
       "name": "다랑쉬오름",
       "location": "제주시 구좌읍 세화리",
       "region": "동",
@@ -71,6 +84,10 @@
     },
     {
       "id": "yongnuni-oreum",
+      "verify": [
+        { "field": "n", "reason": "o" },
+        { "field": "출", "reason": "입" }
+      ],
       "name": "용눈이오름",
       "location": "제주시 구좌읍 종달리",
       "region": "동",
@@ -93,6 +110,10 @@
     },
     {
       "id": "ttarabi-oreum",
+      "verify": [
+        { "field": "roundTrip", "reason": "굼부리 둘레 포함 시간은 코스에 따라 달라요." },
+        { "field": "story", "reason": "\"땅하래비 → 따라비\" 유래는 여러 설 중 하나예요." }
+      ],
       "name": "따라비오름",
       "location": "서귀포시 표선면 가시리",
       "region": "중산간",
@@ -112,6 +133,10 @@
     },
     {
       "id": "abu-oreum",
+      "verify": [
+        { "field": "summitMinutes", "reason": "10~15분은 주차장 기준이고 자료마다 조금 달라요." },
+        { "field": "story", "reason": "\"아부(아버지)\" 유래는 여러 설 중 하나예요." }
+      ],
       "name": "아부오름",
       "location": "제주시 구좌읍 송당리",
       "region": "동",
@@ -131,6 +156,11 @@
     },
     {
       "id": "geum-oreum",
+      "verify": [
+        { "field": "story", "reason": "\"금/검은 신령스럽다는 뜻\" 풀이는 근거가 약해요. 확인이 필요해요." },
+        { "field": "seasons", "reason": "분화구에 물이 고이는 시기는 비 온 뒤 일시적이에요." },
+        { "field": "summitMinutes", "reason": "주차 위치에 따라 달라요." }
+      ],
       "name": "금오름",
       "location": "제주시 한림읍 금악리",
       "region": "서",
@@ -150,6 +180,10 @@
     },
     {
       "id": "gunsan-oreum",
+      "verify": [
+        { "field": "story", "reason": "\"군사 막사\" 유래는 확실하지 않아요. 확인이 필요해요." },
+        { "field": "summitMinutes", "reason": "진입로·주차장 위치에 따라 달라요." }
+      ],
       "name": "군산오름",
       "location": "서귀포시 안덕면 창천리",
       "region": "남",
@@ -169,6 +203,10 @@
     },
     {
       "id": "sangumburi",
+      "verify": [
+        { "field": "입장 정보", "reason": "입장료·운영 시간·휴무일 확인이 필요해요." },
+        { "field": "heightM", "reason": "분화구 바닥과 정상 기준에 따라 높이가 다르게 적혀요." }
+      ],
       "name": "산굼부리",
       "location": "제주시 조천읍 교래리",
       "region": "중산간",
@@ -190,6 +228,10 @@
     },
     {
       "id": "geomun-oreum",
+      "verify": [
+        { "field": "입장 정보", "reason": "사전 예약·탐방 시간·휴무 요일·코스별 시간 확인이 필요해요." },
+        { "field": "summitMinutes", "reason": "코스에 따라 40분~3시간 넘게 걸려요." }
+      ],
       "name": "거문오름",
       "location": "제주시 조천읍 선흘리",
       "region": "중산간",
@@ -211,6 +253,10 @@
     },
     {
       "id": "mulyeongari-oreum",
+      "verify": [
+        { "field": "summitMinutes", "reason": "자료마다 30~50분으로 달라요." },
+        { "field": "notes", "reason": "습지 보호 구역이라 출입 규칙이 바뀔 수 있어요." }
+      ],
       "name": "물영아리오름",
       "location": "서귀포시 남원읍 수망리",
       "region": "남",
@@ -230,6 +276,10 @@
     },
     {
       "id": "songaksan",
+      "verify": [
+        { "field": "notes", "reason": "정상 출입 제한 여부가 바뀌어요. 둘레길만 열려 있을 수 있어요." },
+        { "field": "heightM", "reason": "정상까지 거의 평지라 \"오르는 시간\"이 짧고 자료마다 달라요." }
+      ],
       "name": "송악산",
       "location": "서귀포시 대정읍 상모리",
       "region": "남",
@@ -251,6 +301,10 @@
     },
     {
       "id": "udobong",
+      "verify": [
+        { "field": "입장 정보", "reason": "배편 시간·우도 차량 반입 규칙은 시기마다 달라요." },
+        { "field": "summitMinutes", "reason": "자료마다 20~40분으로 달라요." }
+      ],
       "name": "우도봉",
       "location": "제주시 우도면 연평리",
       "region": "동",
@@ -272,6 +326,10 @@
     },
     {
       "id": "jimibong",
+      "verify": [
+        { "field": "summitMinutes", "reason": "자료마다 20~40분으로 달라요." },
+        { "field": "difficulty", "reason": "짧지만 가팔라서 \"어려움\"으로 적었어요. 기준에 따라 \"보통\"일 수 있어요." }
+      ],
       "name": "지미봉",
       "location": "제주시 구좌읍 종달리",
       "region": "동",
@@ -291,6 +349,10 @@
     },
     {
       "id": "jeoji-oreum",
+      "verify": [
+        { "field": "story", "reason": "\"닥모루 → 저지\" 어원은 확인이 필요해요." },
+        { "field": "roundTrip", "reason": "둘레길·분화구 코스에 따라 시간이 달라요." }
+      ],
       "name": "저지오름",
       "location": "제주시 한경면 저지리",
       "region": "서",
@@ -310,6 +372,11 @@
     },
     {
       "id": "nokkome-oreum",
+      "verify": [
+        { "field": "heightM", "reason": "큰노꼬메(약 834m)와 족은노꼬메(약 774m)가 따로 있어요. 어느 쪽인지 확인이 필요해요." },
+        { "field": "summitMinutes", "reason": "큰노꼬메 기준이라 코스에 따라 달라요." },
+        { "field": "story", "reason": "\"할망 무릎\" 풀이는 지어낸 비유예요. 사실이 아니에요." }
+      ],
       "name": "노꼬메오름",
       "location": "제주시 애월읍 유수암리",
       "region": "중산간",
@@ -329,6 +396,10 @@
     },
     {
       "id": "baekyagi-oreum",
+      "verify": [
+        { "field": "summitMinutes", "reason": "자료마다 15~30분으로 달라요." },
+        { "field": "story", "reason": "\"약초 백 가지\" 유래는 여러 설 중 하나예요." }
+      ],
       "name": "백약이오름",
       "location": "서귀포시 표선면 성읍리",
       "region": "동",
@@ -348,6 +419,10 @@
     },
     {
       "id": "nopeun-oreum",
+      "verify": [
+        { "field": "name", "reason": "\"높은오름\"은 제주에 여러 곳 있어요. 구좌 송당리 것이 맞는지 위치 확인이 필요해요." },
+        { "field": "summitMinutes", "reason": "자료마다 달라요." }
+      ],
       "name": "높은오름",
       "location": "제주시 구좌읍 송당리",
       "region": "동",
@@ -367,6 +442,10 @@
     },
     {
       "id": "yeongjusan",
+      "verify": [
+        { "field": "story", "reason": "이름 유래는 여러 설이 있어요. 확인이 필요해요." },
+        { "field": "summitMinutes", "reason": "계단 구간 기준이라 자료마다 달라요." }
+      ],
       "name": "영주산",
       "location": "서귀포시 표선면 성읍리",
       "region": "동",
@@ -386,6 +465,10 @@
     },
     {
       "id": "gogeunsan",
+      "verify": [
+        { "field": "story", "reason": "\"할망이 앉아 쉬던 곳\"은 지어낸 비유예요. 사실이 아니에요." },
+        { "field": "summitMinutes", "reason": "코스에 따라 달라요." }
+      ],
       "name": "고근산",
       "location": "서귀포시 서호동",
       "region": "남",
@@ -405,6 +488,10 @@
     },
     {
       "id": "suwolbong",
+      "verify": [
+        { "field": "summitMinutes", "reason": "주차 위치에 따라 5~15분으로 달라요." },
+        { "field": "story", "reason": "수월·녹고 남매 전설은 판본마다 내용이 달라요." }
+      ],
       "name": "수월봉",
       "location": "제주시 한경면 고산리",
       "region": "서",
@@ -424,6 +511,10 @@
     },
     {
       "id": "dodubong",
+      "verify": [
+        { "field": "story", "reason": "\"섬의 머리\"라는 이름 풀이는 확인이 필요해요." },
+        { "field": "summitMinutes", "reason": "자료마다 10~20분으로 달라요." }
+      ],
       "name": "도두봉",
       "location": "제주시 도두일동",
       "region": "북",
@@ -443,6 +534,10 @@
     },
     {
       "id": "sarabong",
+      "verify": [
+        { "field": "summitMinutes", "reason": "코스에 따라 15~25분으로 달라요." },
+        { "field": "story", "reason": "\"사봉낙조\" 표현의 출처 확인이 필요해요." }
+      ],
       "name": "사라봉",
       "location": "제주시 건입동",
       "region": "북",
@@ -462,6 +557,10 @@
     },
     {
       "id": "eoseungsaengak",
+      "verify": [
+        { "field": "입장 정보", "reason": "한라산 탐방 통제와 겨울철 장비 규정은 날씨에 따라 바뀌어요." },
+        { "field": "heightM", "reason": "해발고도(약 1169m) 기준이고, 오르는 높이는 약 130m예요." }
+      ],
       "name": "어승생악",
       "location": "제주시 해안동 (한라산 어리목)",
       "region": "중산간",
