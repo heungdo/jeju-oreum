@@ -1,0 +1,8 @@
+# 비밀 값(API 키·비밀번호·토큰)이 들어갈 수 있는 파일은 올리지 않음
+.env
+.env.*
+*.key
+*.pem
+secrets/
+config.local.js
+*.local.js
